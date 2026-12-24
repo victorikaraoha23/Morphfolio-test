@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://victorikaraoha23.github.io/Morphfolio-test/sitemap.xml

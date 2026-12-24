@@ -1,11 +1,19 @@
 {
   "formatVersion": 1,
   "templateId": "folio-editorial",
-  "sourceRevision": 2,
+  "sourceRevision": 6,
   "files": [
     {
       "path": "index.html",
-      "sha256": "e1a62b914e1ec242c5fd22257271b347f89dd2b9ab3443cba84332617693484a"
+      "sha256": "ab82c5567a3114d35f66cd2f0f6bcaa6a8def4240e429458dd1da2ff878c099a"
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "56ee99e533e42f080cb68f6e88bb44d8c37454d3c826cf68a0821ef137187366"
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "70bafcf564306529891b842d185b526dfefdcc120343d60d567962cedbeecad2"
     }
   ]
 }
