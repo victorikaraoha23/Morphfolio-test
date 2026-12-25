@@ -1,11 +1,11 @@
 {
   "formatVersion": 1,
   "templateId": "folio-editorial",
-  "sourceRevision": 6,
+  "sourceRevision": 7,
   "files": [
     {
       "path": "index.html",
-      "sha256": "ab82c5567a3114d35f66cd2f0f6bcaa6a8def4240e429458dd1da2ff878c099a"
+      "sha256": "d2bfa1f0915cecfe9fb266719c2bfeb81fc7aac3b7e09cdec96dff2b102f25f6"
     },
     {
       "path": "robots.txt",
