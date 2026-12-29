@@ -1,23 +1,23 @@
 {
   "formatVersion": 1,
   "templateId": "ai-authored",
-  "sourceRevision": 9,
+  "sourceRevision": 12,
   "files": [
     {
       "path": "about.html",
-      "sha256": "02e28b6555ed4a25fcae6dd8295e17ef413eb8a75214604f96a8737cc31e58b4"
+      "sha256": "388c5a666cf44d234c9481d17d6977ac61f425d330dea0d29b1fe5617a90857b"
     },
     {
       "path": "contact.html",
-      "sha256": "f4bb331379bd6bc1be27240fa6cf26fefa89f884094c60754f402815b8d2874f"
+      "sha256": "4ce6ef77c055fd30ad8682c4b139ce37c7adc3cb15dde38504d33104aa8b9692"
     },
     {
       "path": "index.html",
-      "sha256": "65583cd233778f3a7bd6f43c70e2687fbfe2f4f8c9b3115906a4a4913c63d494"
+      "sha256": "cc647b33db2c68f6c819ff051ad7b91a45d18da223a41ced8948bba7536b9220"
     },
     {
       "path": "projects.html",
-      "sha256": "9f48a45f07d63a0b2b01d23722b8967e9395768911f045f2a0e2faccae00c409"
+      "sha256": "bf563c396f5ea1ee4c28c936b02d9fb146cbe6dca2074990a93eea1d2f0cacbd"
     },
     {
       "path": "robots.txt",
