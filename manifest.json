@@ -1,11 +1,23 @@
 {
   "formatVersion": 1,
-  "templateId": "folio-editorial",
-  "sourceRevision": 7,
+  "templateId": "ai-authored",
+  "sourceRevision": 9,
   "files": [
     {
+      "path": "about.html",
+      "sha256": "02e28b6555ed4a25fcae6dd8295e17ef413eb8a75214604f96a8737cc31e58b4"
+    },
+    {
+      "path": "contact.html",
+      "sha256": "f4bb331379bd6bc1be27240fa6cf26fefa89f884094c60754f402815b8d2874f"
+    },
+    {
       "path": "index.html",
-      "sha256": "d2bfa1f0915cecfe9fb266719c2bfeb81fc7aac3b7e09cdec96dff2b102f25f6"
+      "sha256": "65583cd233778f3a7bd6f43c70e2687fbfe2f4f8c9b3115906a4a4913c63d494"
+    },
+    {
+      "path": "projects.html",
+      "sha256": "9f48a45f07d63a0b2b01d23722b8967e9395768911f045f2a0e2faccae00c409"
     },
     {
       "path": "robots.txt",
@@ -13,7 +25,7 @@
     },
     {
       "path": "sitemap.xml",
-      "sha256": "70bafcf564306529891b842d185b526dfefdcc120343d60d567962cedbeecad2"
+      "sha256": "2da1b2ceedab55c7e6169f72df2d9817d2e4b235fdd00d92d5763eb4280f8d7f"
     }
   ]
 }
