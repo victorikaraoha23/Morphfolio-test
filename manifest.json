@@ -1,19 +1,15 @@
 {
   "formatVersion": 1,
   "templateId": "ai-authored",
-  "sourceRevision": 13,
+  "sourceRevision": 14,
   "files": [
     {
       "path": "contact.html",
-      "sha256": "b8110c5528d9566668c5329ad7e0810e4dff21e79c0e961b997cdf46e748fd96"
+      "sha256": "5973fa51dc676c9b9c2beb275b42c86b96f6a407e6133cecf26f24475ea02489"
     },
     {
       "path": "index.html",
-      "sha256": "07c597f7b120d0d606b916072cf2ee1983efc4f68783140b414cc0d9143517a4"
-    },
-    {
-      "path": "projects.html",
-      "sha256": "9670b9f752a8f8de74f2416921050aab83f363cc4605287a5fc9b2fe9f1af013"
+      "sha256": "f5a153b4c437ce8dd2d6ac2969caf6331f7746dac88d74c8f1f119c0d52f7974"
     },
     {
       "path": "robots.txt",
@@ -21,11 +17,15 @@
     },
     {
       "path": "sitemap.xml",
-      "sha256": "19d50ff3acf628b633575651cb1257bf44556b3dda1db6fce27caf095ea48a51"
+      "sha256": "4845f05b010fcc4a76c031fcfb4c75a3c07b1128da89faaab03364f925e76d5b"
     },
     {
       "path": "stack.html",
-      "sha256": "67540f379edcc78c66be0ef09ed55d4b47df0bde457abb82fa66c04163d73526"
+      "sha256": "de74c98b93dbbd1413fd022077105a4118186300cbb508ba3db217468f1bc215"
+    },
+    {
+      "path": "work.html",
+      "sha256": "53350e89219bfc82d96c6a5be03921b096659e55c6019ea5095025e0cdee4daf"
     }
   ]
 }
