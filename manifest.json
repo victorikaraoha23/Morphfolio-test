@@ -1,23 +1,19 @@
 {
   "formatVersion": 1,
   "templateId": "ai-authored",
-  "sourceRevision": 12,
+  "sourceRevision": 13,
   "files": [
     {
-      "path": "about.html",
-      "sha256": "388c5a666cf44d234c9481d17d6977ac61f425d330dea0d29b1fe5617a90857b"
-    },
-    {
       "path": "contact.html",
-      "sha256": "4ce6ef77c055fd30ad8682c4b139ce37c7adc3cb15dde38504d33104aa8b9692"
+      "sha256": "b8110c5528d9566668c5329ad7e0810e4dff21e79c0e961b997cdf46e748fd96"
     },
     {
       "path": "index.html",
-      "sha256": "cc647b33db2c68f6c819ff051ad7b91a45d18da223a41ced8948bba7536b9220"
+      "sha256": "07c597f7b120d0d606b916072cf2ee1983efc4f68783140b414cc0d9143517a4"
     },
     {
       "path": "projects.html",
-      "sha256": "bf563c396f5ea1ee4c28c936b02d9fb146cbe6dca2074990a93eea1d2f0cacbd"
+      "sha256": "9670b9f752a8f8de74f2416921050aab83f363cc4605287a5fc9b2fe9f1af013"
     },
     {
       "path": "robots.txt",
@@ -25,7 +21,11 @@
     },
     {
       "path": "sitemap.xml",
-      "sha256": "2da1b2ceedab55c7e6169f72df2d9817d2e4b235fdd00d92d5763eb4280f8d7f"
+      "sha256": "19d50ff3acf628b633575651cb1257bf44556b3dda1db6fce27caf095ea48a51"
+    },
+    {
+      "path": "stack.html",
+      "sha256": "67540f379edcc78c66be0ef09ed55d4b47df0bde457abb82fa66c04163d73526"
     }
   ]
 }

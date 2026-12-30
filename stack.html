@@ -1,0 +1,520 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A technical inventory of skills, technologies, and tools categorized by domain (Frontend, Backend, AI/ML, Infrastructure). Presented as a clean, searchable list or grid of technology cards."><meta name="theme-color" content="#f8f7f4"><meta property="og:type" content="website"><meta property="og:title" content="Stack — Chibueze Victor Ikaraoha | Systems Engineer &amp; Micro-SaaS Builder"><meta property="og:description" content="A technical inventory of skills, technologies, and tools categorized by domain (Frontend, Backend, AI/ML, Infrastructure). Presented as a clean, searchable list or grid of technology cards."><link rel="canonical" href="https://victorikaraoha23.github.io/Morphfolio-test/stack.html"><meta property="og:url" content="https://victorikaraoha23.github.io/Morphfolio-test/stack.html"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Stack — Chibueze Victor Ikaraoha | Systems Engineer &amp; Micro-SaaS Builder"><meta name="twitter:description" content="A technical inventory of skills, technologies, and tools categorized by domain (Frontend, Backend, AI/ML, Infrastructure). Presented as a clean, searchable list or grid of technology cards."><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Chibueze Ikaraoha","description":"A technical inventory of skills, technologies, and tools categorized by domain (Frontend, Backend, AI/ML, Infrastructure). Presented as a clean, searchable list or grid of technology cards.","dateModified":"2026-12-30T09:25:43.894Z","url":"https://victorikaraoha23.github.io/Morphfolio-test/stack.html","sameAs":[]}</script><title>Stack — Chibueze Victor Ikaraoha | Systems Engineer &amp; Micro-SaaS Builder</title><style>
+:root{color-scheme:light dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;line-height:1.5}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit}
+button,a,summary{touch-action:manipulation}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.mf-skip-link{position:absolute;left:1rem;top:-5rem;z-index:9999;padding:.75rem 1rem;background:#111;color:#fff}
+.mf-skip-link:focus{top:1rem}
+.mf-source-completeness{padding:2rem;display:grid;gap:1.5rem}
+.mf-source-projects,.mf-source-project-links,.mf-source-skills,.mf-source-experience,.mf-source-education,.mf-source-social,.mf-source-profile{display:grid;gap:.75rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style><style>:root {
+  --bg-obsidian: #0A0A0C;
+  --bg-surface: #121216;
+  --border-subtle: #222228;
+  --text-primary: #F4F4F5;
+  --text-secondary: #9CA3AF;
+  --accent-emerald: #10B981;
+  --accent-amber: #F59E0B;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; transition: opacity 0.2s ease; }
+ul { list-style: none; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.mono-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.grid-bento {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.5rem;
+}
+
+/* Navigation */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10, 10, 12, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1rem 0;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--accent-emerald);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+  70% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.nav-link:hover { color: var(--text-primary); }
+
+.btn-nav {
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.btn-nav:hover {
+  border-color: var(--text-primary);
+  background: var(--text-primary);
+  color: var(--bg-obsidian);
+}
+
+/* Hero Section */
+.hero {
+  padding: 8rem 0 4rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-eyebrow {
+  color: var(--accent-emerald);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  margin-bottom: 1.5rem;
+  max-width: 900px;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin-bottom: 2.5rem;
+}
+
+.cta-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 4rem;
+}
+
+.btn-primary {
+  background: var(--text-primary);
+  color: var(--bg-obsidian);
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.btn-secondary {
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.btn-secondary:hover { border-color: var(--text-secondary); }
+
+/* Quick Proof Strip */
+.proof-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.metric-value {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.metric-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Projects Section */
+.projects-section {
+  padding: 6rem 0;
+}
+
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  position: relative;
+}
+
+.project-card:hover {
+  border-color: var(--text-secondary);
+  transform: translateY(-2px);
+}
+
+.card-meta {
+  margin-bottom: 1rem;
+}
+
+.category-pill {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+  color: var(--accent-amber);
+  text-transform: uppercase;
+}
+
+.project-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.project-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tech-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  background: rgba(255,255,255,0.05);
+  padding: 0.25rem 0.5rem;
+  border-radius: 2px;
+}
+
+.card-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-link::after {
+  content: "→";
+  transition: transform 0.2s;
+}
+
+.card-link:hover::after { transform: translateX(4px); }
+
+/* Bento Grid Assignments */
+.bento-wide { grid-column: span 12; }
+.bento-half { grid-column: span 6; }
+
+@media (max-width: 768px) {
+  .bento-half { grid-column: span 12; }
+  .nav-links { display: none; }
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 4rem 0;
+  margin-top: 4rem;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.footer-actions {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.contact-btn {
+  color: var(--accent-emerald);
+  font-weight: 600;
+  border-bottom: 1px solid transparent;
+}
+
+.contact-btn:hover {
+  border-bottom-color: var(--accent-emerald);
+}</style></head><body><a class="mf-skip-link" href="#main">Skip to content</a><main id="main">
+
+
+
+<div class="stack-container">
+  
+  
+  <header class="stack-header">
+    <h1 class="stack-title">Technical Inventory</h1>
+    <p class="stack-subtitle">
+      A categorized breakdown of the languages, frameworks, infrastructure, and AI tooling used to build autonomous systems and micro-SaaS products.
+    </p>
+  </header>
+
+  
+  <div class="stack-grid">
+    
+    
+    <div class="stack-category">
+      <div class="category-label"><span class="category-dot"></span>Frontend &amp; Scripting</div>
+      <ul class="tech-list">
+        <li class="tech-item">
+          <span class="tech-name">TypeScript</span>
+          <span class="tech-detail">Strict Mode</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">JavaScript</span>
+          <span class="tech-detail">ES Modules</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">Python</span>
+          <span class="tech-detail">3.11+</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">C#</span>
+          <span class="tech-detail">Backend Logic</span>
+        </li>
+      </ul>
+    </div>
+
+    
+    <div class="stack-category">
+      <div class="category-label"><span class="category-dot"></span>Frameworks &amp; Libraries</div>
+      <ul class="tech-list">
+        <li class="tech-item">
+          <span class="tech-name">Next.js</span>
+          <span class="tech-detail">App Router</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">React</span>
+          <span class="tech-detail">v18 / v19</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">FastAPI</span>
+          <span class="tech-detail">Async Backend</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">Tailwind CSS</span>
+          <span class="tech-detail">Utility First</span>
+        </li>
+      </ul>
+    </div>
+
+    
+    <div class="stack-category">
+      <div class="category-label"><span class="category-dot"></span>Infrastructure &amp; Data</div>
+      <ul class="tech-list">
+        <li class="tech-item">
+          <span class="tech-name">PostgreSQL</span>
+          <span class="tech-detail">Neon Serverless</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">Drizzle ORM</span>
+          <span class="tech-detail">Type-safe SQL</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">Vercel</span>
+          <span class="tech-detail">Edge Deployment</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">Supabase</span>
+          <span class="tech-detail">Auth &amp; DB</span>
+        </li>
+      </ul>
+    </div>
+
+    
+    <div class="stack-category">
+      <div class="category-label"><span class="category-dot"></span>AI &amp; Automation</div>
+      <ul class="tech-list">
+        <li class="tech-item">
+          <span class="tech-name">Claude Code</span>
+          <span class="tech-detail">CLI Agent</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">OpenRouter</span>
+          <span class="tech-detail">Model Routing</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">WorkOS AuthKit</span>
+          <span class="tech-detail">Enterprise SSO</span>
+        </li>
+        <li class="tech-item">
+          <span class="tech-name">n8n</span>
+          <span class="tech-detail">Workflow Automation</span>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  
+  <section class="evidence-section">
+    <h2 class="evidence-heading">Applied Technology by Project</h2>
+    
+    
+    <div class="project-tech-block">
+      <div class="project-header">
+        <span class="project-name">Sellbird</span>
+        <span class="project-status">IN PROGRESS</span>
+      </div>
+      <div class="project-tags">
+        <a class="tag-pill">Python 3.11+</a>
+        <a class="tag-pill">Claude Code CLI</a>
+        <a class="tag-pill">Codex CLI</a>
+        <a class="tag-pill">Gmail API</a>
+        <a class="tag-pill">Microsoft 365 API</a>
+        <a class="tag-pill">SMTP</a>
+        <a class="tag-pill">OpenStreetMap</a>
+        <a class="tag-pill">Reoon</a>
+      </div>
+    </div>
+
+    
+    <div class="project-tech-block">
+      <div class="project-header">
+        <span class="project-name">Citable</span>
+        <span class="project-status">IN PROGRESS</span>
+      </div>
+      <div class="project-tags">
+        <a class="tag-pill">Next.js 14</a>
+        <a class="tag-pill">React 18</a>
+        <a class="tag-pill">TypeScript</a>
+        <a class="tag-pill">Tailwind CSS</a>
+        <a class="tag-pill">PostgreSQL</a>
+        <a class="tag-pill">Drizzle ORM</a>
+        <a class="tag-pill">OpenRouter</a>
+        <a class="tag-pill">Vitest</a>
+      </div>
+    </div>
+
+    
+    <div class="project-tech-block">
+      <div class="project-header">
+        <span class="project-name">MorphFolio</span>
+        <span class="project-status">IN PROGRESS</span>
+      </div>
+      <div class="project-tags">
+        <a class="tag-pill">Next.js App Router</a>
+        <a class="tag-pill">React 19</a>
+        <a class="tag-pill">TypeScript</a>
+        <a class="tag-pill">Tailwind CSS 4</a>
+        <a class="tag-pill">Neon PostgreSQL</a>
+        <a class="tag-pill">Drizzle</a>
+        <a class="tag-pill">Vercel AI SDK</a>
+        <a class="tag-pill">GitHub App</a>
+      </div>
+    </div>
+
+    
+    <div class="project-tech-block">
+      <div class="project-header">
+        <span class="project-name">Promptforger</span>
+        <span class="project-status">IN PROGRESS</span>
+      </div>
+      <div class="project-tags">
+        <a class="tag-pill">Node.js 22+</a>
+        <a class="tag-pill">npm</a>
+        <a class="tag-pill">Supabase</a>
+        <a class="tag-pill">Playwright</a>
+        <a class="tag-pill">Vercel</a>
+      </div>
+    </div>
+
+  </section>
+</div></main></body></html>
