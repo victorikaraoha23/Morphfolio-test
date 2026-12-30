@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A detailed showcase of software projects, categorized by type (AI/ML, Other), highlighting technical stacks and problem-solving impact."><meta name="theme-color" content="#f8f7f4"><meta property="og:type" content="website"><meta property="og:title" content="Work — Chibueze Victor Ikaraoha: Professional Developer Portfolio"><meta property="og:description" content="A detailed showcase of software projects, categorized by type (AI/ML, Other), highlighting technical stacks and problem-solving impact."><link rel="canonical" href="https://victorikaraoha23.github.io/Morphfolio-test/work.html"><meta property="og:url" content="https://victorikaraoha23.github.io/Morphfolio-test/work.html"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Work — Chibueze Victor Ikaraoha: Professional Developer Portfolio"><meta name="twitter:description" content="A detailed showcase of software projects, categorized by type (AI/ML, Other), highlighting technical stacks and problem-solving impact."><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Chibueze Ikaraoha","description":"A detailed showcase of software projects, categorized by type (AI/ML, Other), highlighting technical stacks and problem-solving impact.","dateModified":"2026-12-30T10:21:04.864Z","url":"https://victorikaraoha23.github.io/Morphfolio-test/work.html","sameAs":[]}</script><title>Work — Chibueze Victor Ikaraoha: Professional Developer Portfolio</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Detailed case studies for each major project, emphasizing the &#39;why&#39; and &#39;how&#39; alongside the &#39;what&#39;."><meta name="theme-color" content="#f8f7f4"><meta property="og:type" content="website"><meta property="og:title" content="Work — Chibueze Victor Ikaraoha: Autonomous Systems Portfolio"><meta property="og:description" content="Detailed case studies for each major project, emphasizing the &#39;why&#39; and &#39;how&#39; alongside the &#39;what&#39;."><link rel="canonical" href="https://victorikaraoha23.github.io/Morphfolio-test/work.html"><meta property="og:url" content="https://victorikaraoha23.github.io/Morphfolio-test/work.html"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Work — Chibueze Victor Ikaraoha: Autonomous Systems Portfolio"><meta name="twitter:description" content="Detailed case studies for each major project, emphasizing the &#39;why&#39; and &#39;how&#39; alongside the &#39;what&#39;."><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Chibueze Ikaraoha","description":"Detailed case studies for each major project, emphasizing the 'why' and 'how' alongside the 'what'.","dateModified":"2026-12-30T17:07:28.716Z","url":"https://victorikaraoha23.github.io/Morphfolio-test/work.html","sameAs":[]}</script><title>Work — Chibueze Victor Ikaraoha: Autonomous Systems Portfolio</title><style>
 :root{color-scheme:light dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -13,319 +13,443 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 .mf-source-projects,.mf-source-project-links,.mf-source-skills,.mf-source-experience,.mf-source-education,.mf-source-social,.mf-source-profile{display:grid;gap:.75rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style><style>:root {
-  --bg-gradient-start: #e0f2fe; /* Light Blue */
-  --bg-gradient-mid: #fae8ff; /* Soft Purple */
-  --bg-gradient-end: #ccfbf1; /* Soft Teal */
-  --glass-bg: rgba(255, 255, 255, 0.65);
-  --glass-border: rgba(255, 255, 255, 0.8);
-  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-accent: #2563eb;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --bg-deep: #050505;
+  --bg-surface: #0a0a0a;
+  --bg-elevated: #141414;
+  
+  --text-primary: #f2f2f2;
+  --text-secondary: #8a8a8a;
+  --text-dim: #444;
+
+  --accent-lime: #ccff00;
+  --accent-cyan: #00f0ff;
+  --accent-red: #ff3366;
+
+  --border-thin: 1px solid #222;
+  --border-strong: 1px solid #444;
+  --border-glow: 0 0 15px rgba(204, 255, 0, 0.15);
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font-family: var(--font-sans);
+  background-color: var(--bg-deep);
   color: var(--text-primary);
+  font-family: var(--font-body);
   line-height: 1.6;
-  background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-mid) 50%, var(--bg-gradient-end) 100%);
-  background-attachment: fixed;
-  -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
 }
 
-a { text-decoration: none; color: inherit; transition: all 0.2s ease; }
-ul { list-style: none; }
+/* Utilities */
+.container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; width: 100%; }
+.mono { font-family: var(--font-mono); letter-spacing: -0.02em; }
+.text-accent { color: var(--accent-lime); }
+.text-dim { color: var(--text-secondary); }
+.grid-bg {
+  position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+  background-image: 
+    linear-gradient(var(--border-thin) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border-thin) 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: -1;
+}
 
+/* Typography */
 h1, h2, h3, h4 {
+  font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-  color: var(--text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
 }
 
-.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+.display-xl {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.9;
+  margin-bottom: 2rem;
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--accent-lime);
+  margin-bottom: 1rem;
+  display: block;
+}
 
 /* Navigation */
-.navbar {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(255, 255, 255, 0.8);
+.top-bar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(5, 5, 5, 0.85);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
-  padding: 1rem 0;
+  border-bottom: var(--border-thin);
+  padding: 1.25rem 0;
 }
 
 .nav-inner { display: flex; justify-content: space-between; align-items: center; }
 
-.wordmark {
-  font-weight: 800;
+.brand {
+  font-family: var(--font-mono);
+  font-weight: 700;
   font-size: 1.1rem;
-  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+
+.nav-link {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover, .nav-link.active { color: var(--text-primary); }
+.nav-link.active::after {
+  content: ''; position: absolute; bottom: -1.25rem; left: 0; width: 100%; height: 2px;
+  background: var(--accent-lime);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 0.75rem;
+  font-family: var(--font-mono); font-size: 0.9rem; font-weight: 700;
+  padding: 1rem 2rem; text-decoration: none; transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--accent-lime); color: #000; border: 1px solid var(--accent-lime);
+}
+
+.btn-primary:hover {
+  background: #fff; border-color: #fff; transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(204, 255, 0, 0.3);
+}
+
+.btn-outline {
+  background: transparent; color: var(--text-primary); border: var(--border-thin);
+}
+
+.btn-outline:hover {
+  border-color: var(--text-primary); background: rgba(255,255,255,0.05);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 10rem 0 6rem;
+  border-bottom: var(--border-thin);
+  position: relative;
+}
+
+.hero-intro {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin-bottom: 3rem;
+  border-left: 3px solid var(--accent-lime);
+  padding-left: 1.5rem;
+}
+
+.cta-row { display: flex; gap: 1.5rem; align-items: center; }
+
+/* Work Grid & Cards */
+.work-section { padding: 8rem 0; }
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+}
+
+.project-card {
+  grid-column: span 6;
+  border: var(--border-thin);
+  padding: 2.5rem;
+  background: var(--bg-surface);
+  transition: all 0.3s var(--ease-out);
+  position: relative;
   display: flex;
-  align-items: center;
-  gap: 0.75rem;
+  flex-direction: column;
+  min-height: 450px;
+}
+
+.project-card:hover {
+  border-color: var(--text-dim);
+  background: var(--bg-elevated);
+  transform: translateY(-4px);
+}
+
+.card-top {
+  display: flex; justify-content: space-between; margin-bottom: 2rem;
+  font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-secondary);
+}
+
+.card-category { color: var(--accent-cyan); }
+
+.project-title {
+  font-size: 2.25rem; margin-bottom: 1rem; color: var(--text-primary);
+}
+
+.project-desc {
+  color: var(--text-secondary); font-size: 1rem; margin-bottom: 2rem; flex-grow: 1;
+}
+
+.tech-list {
+  display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem;
+}
+
+.tech-tag {
+  font-family: var(--font-mono); font-size: 0.7rem;
+  padding: 0.25rem 0.6rem; border: 1px solid #333; color: var(--text-secondary);
+}
+
+.card-action {
+  font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600;
+  color: var(--text-primary); display: flex; align-items: center; gap: 0.5rem;
+}
+
+.card-action:hover { color: var(--accent-lime); }
+
+/* Featured Card */
+.project-card.featured {
+  grid-column: span 12;
+  background: linear-gradient(180deg, var(--bg-surface) 0%, #111 100%);
+  border-color: var(--accent-lime);
+  box-shadow: var(--border-glow);
+}
+
+.featured-badge {
+  position: absolute; top: 0; right: 0;
+  background: var(--accent-lime); color: #000;
+  font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700;
+  padding: 0.4rem 1rem; text-transform: uppercase;
+}
+
+/* Editorial List (Work Page) */
+.wp-list { list-style: none; }
+
+.wp-item {
+  border-top: var(--border-thin);
+  position: relative;
+}
+
+.wp-item:last-child { border-bottom: var(--border-thin); }
+
+.wp-item-link {
+  display: grid; grid-template-columns: 1fr auto;
+  padding: 3rem 0; text-decoration: none; color: inherit;
+  transition: background 0.2s ease;
+}
+
+.wp-item:hover { background: var(--bg-surface); }
+
+.wp-item-title { font-size: 2.5rem; font-weight: 600; margin-bottom: 0.5rem; }
+.wp-item-desc { color: var(--text-secondary); max-width: 600px; margin-bottom: 1rem; }
+
+.wp-arrow { font-size: 2rem; transition: transform 0.3s ease; color: var(--text-dim); }
+.wp-item:hover .wp-arrow { transform: rotate(-45deg); color: var(--accent-lime); }
+
+/* Terminal / About Components */
+.terminal-window {
+  background: #000; border: var(--border-strong);
+  border-radius: 4px; overflow: hidden;
+  font-family: var(--font-mono); font-size: 0.9rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.terminal-header {
+  background: #1a1a1a; padding: 0.5rem 1rem;
+  display: flex; gap: 0.5rem; align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #444; }
+
+.terminal-body { padding: 1.5rem; color: var(--text-secondary); }
+.cmd-line { display: block; margin-bottom: 0.75rem; }
+.prompt { color: var(--accent-lime); margin-right: 0.5rem; }
+.comment { color: #555; font-style: italic; }
+.highlight { color: var(--accent-cyan); }
+
+/* Contact Panel */
+.contact-panel {
+  background: var(--bg-surface);
+  border: var(--border-thin);
+  padding: 3rem;
+  display: flex; flex-direction: column; gap: 2rem;
+}
+
+.email-link {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 700; color: var(--text-primary);
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.email-link:hover {
+  color: var(--accent-lime); border-bottom-color: var(--accent-lime);
 }
 
 .status-badge {
-  font-size: 0.7rem;
-  font-weight: 600;
-  padding: 0.25rem 0.6rem;
-  border-radius: 100px;
-  background: rgba(16, 185, 129, 0.1);
-  color: #059669;
-  border: 1px solid rgba(16, 185, 129, 0.2);
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 16px; background: rgba(204, 255, 0, 0.1);
+  border: 1px solid rgba(204, 255, 0, 0.2);
+  border-radius: 100px; font-family: var(--font-mono); font-size: 0.8rem;
+  color: var(--accent-lime); margin-bottom: 1.5rem;
 }
 
 .status-dot {
-  width: 6px; height: 6px;
-  background-color: #10B981;
-  border-radius: 50%;
+  width: 8px; height: 8px; background-color: var(--accent-lime);
+  border-radius: 50%; animation: pulse 2s infinite;
 }
 
-.nav-links { display: flex; gap: 2rem; align-items: center; }
-.nav-link { font-size: 0.9rem; font-weight: 500; color: var(--text-secondary); }
-.nav-link:hover { color: var(--text-primary); }
-
-.btn-glass {
-  font-size: 0.85rem;
-  padding: 0.5rem 1.25rem;
-  border-radius: 8px;
-  font-weight: 600;
-  background: rgba(255, 255, 255, 0.5);
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  color: var(--text-primary);
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(204, 255, 0, 0.4); }
+  70% { box-shadow: 0 0 0 6px rgba(204, 255, 0, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(204, 255, 0, 0); }
 }
 
-.btn-glass:hover { background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
-
-/* Hero Section */
-.hero { padding: 8rem 0 6rem; text-align: center; }
-.hero-title { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1.5rem; background: linear-gradient(135deg, #1e293b 0%, #475569 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-.hero-subtitle { font-size: 1.15rem; color: var(--text-secondary); max-width: 650px; margin: 0 auto 2.5rem; line-height: 1.7; }
-.cta-group { display: flex; justify-content: center; gap: 1rem; margin-bottom: 4rem; }
-.btn-primary { background: var(--text-primary); color: #fff; padding: 0.75rem 1.75rem; border-radius: 8px; font-weight: 600; font-size: 0.95rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,0,0,0.15); }
-.btn-secondary { background: rgba(255, 255, 255, 0.4); color: var(--text-primary); padding: 0.75rem 1.75rem; border-radius: 8px; font-weight: 600; font-size: 0.95rem; border: 1px solid rgba(255, 255, 255, 0.6); }
-.btn-secondary:hover { background: rgba(255, 255, 255, 0.7); }
-
-/* Projects Section */
-.projects-section { padding: 4rem 0 8rem; }
-.section-header { margin-bottom: 3rem; display: flex; justify-content: space-between; align-items: baseline; }
-.section-title { font-size: 1.5rem; color: var(--text-secondary); font-weight: 600; }
-.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2rem; }
-.project-card { padding: 2rem; display: flex; flex-direction: column; height: 100%; background: var(--glass-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow); border-radius: 16px; transition: transform 0.3s ease, box-shadow 0.3s ease; }
-.project-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(31, 38, 135, 0.12); }
-.card-meta { margin-bottom: 1rem; }
-.category-pill { font-size: 0.7rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 100px; background: rgba(59, 130, 246, 0.1); color: #2563eb; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block; }
-.project-card h3 { font-size: 1.35rem; margin-bottom: 0.75rem; }
-.project-desc { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; flex-grow: 1; }
-.tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
-.tech-badge { font-size: 0.75rem; color: var(--text-secondary); background: rgba(255, 255, 255, 0.4); padding: 0.25rem 0.6rem; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.6); }
-.card-link { font-size: 0.9rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem; color: var(--text-primary); }
-.card-link::after { content: "→"; transition: transform 0.2s; }
-.card-link:hover::after { transform: translateX(4px); }
-
 /* Footer */
-footer { padding: 4rem 0; text-align: center; color: var(--text-secondary); font-size: 0.9rem; border-top: 1px solid rgba(255, 255, 255, 0.5); }
-.footer-actions { display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem; }
-.contact-btn { font-weight: 600; color: var(--text-primary); border-bottom: 1px solid transparent; }
-.contact-btn:hover { border-bottom-color: var(--text-primary); }
+footer {
+  border-top: var(--border-thin);
+  padding: 4rem 0; margin-top: 4rem;
+}
 
-/* Stack Page Specific Styles */
-.stack-container { max-width: 1200px; margin: 0 auto; padding: 4rem 1.5rem; position: relative; z-index: 1; }
-.stack-header { margin-bottom: 4rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(255, 255, 255, 0.3); }
-.stack-title { font-size: 3rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 1rem; background: linear-gradient(135deg, #1e3a8a 0%, #7c3aed 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1.1; }
-.stack-subtitle { color: #4B5563; font-size: 1.1rem; line-height: 1.6; max-width: 600px; font-weight: 400; }
-.stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 5rem; }
-.stack-category { background: var(--glass-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid var(--glass-border); border-radius: 16px; padding: 2rem; box-shadow: var(--glass-shadow); transition: transform 0.3s ease, box-shadow 0.3s ease; }
-.stack-category:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08); border-color: rgba(255, 255, 255, 1); }
-.category-label { font-size: 1.1rem; font-weight: 700; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem; letter-spacing: -0.02em; }
-.category-dot { width: 10px; height: 10px; background: linear-gradient(135deg, #3b82f6, #8b5cf6); border-radius: 50%; box-shadow: 0 0 8px rgba(59, 130, 246, 0.5); }
-.tech-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem; }
-.tech-item { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 0.75rem; border-bottom: 1px dashed rgba(0, 0, 0, 0.1); }
-.tech-name { font-weight: 600; font-size: 1rem; color: #111827; }
-.tech-detail { font-size: 0.85rem; color: #6B7280; font-weight: 500; }
-.evidence-section { margin-top: 2rem; padding-top: 3rem; border-top: 1px solid rgba(255, 255, 255, 0.4); }
-.evidence-heading { font-size: 1.75rem; font-weight: 700; margin-bottom: 2.5rem; color: #1F2937; letter-spacing: -0.02em; }
-.project-tech-block { margin-bottom: 3rem; }
-.project-header { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1.25rem; }
-.project-name { font-size: 1.25rem; font-weight: 700; color: #111827; }
-.project-status { font-size: 0.75rem; padding: 4px 8px; border-radius: 20px; background: rgba(255, 255, 255, 0.5); color: #D97706; border: 1px solid rgba(217, 119, 6, 0.2); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
-.project-tags { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-.tag-pill { font-size: 0.9rem; padding: 0.5rem 1rem; background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(255, 255, 255, 1); color: #374151; text-decoration: none; border-radius: 8px; transition: all 0.2s ease; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03); }
-.tag-pill:hover { background: #ffffff; color: #2563EB; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1); }
+.footer-grid { display: flex; justify-content: space-between; align-items: flex-start; }
 
-/* Contact Page Specific Styles */
-.hero-contact { padding: 100px 0 60px; text-align: center; }
-.display-heading { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 24px; background: linear-gradient(to right, #1e293b, #4f46e5); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-.lead-text { font-size: 1.25rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 48px; }
-.action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px; margin: 0 auto; text-align: left; }
-.primary-cta { display: flex; align-items: center; justify-content: center; gap: 12px; background: var(--text-primary); color: white; padding: 24px; border-radius: 16px; font-weight: 600; font-size: 1.1rem; transition: all 0.2s ease; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-.primary-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); background: #1e293b; }
-.info-card { background: var(--glass-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--glass-border); border-radius: 24px; box-shadow: var(--glass-shadow); padding: 40px; }
-.info-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,0.05); }
-.info-row:last-child { border-bottom: none; }
-.label { font-size: 0.9rem; color: var(--text-secondary); font-weight: 500; }
-.value { font-weight: 600; color: var(--text-primary); }
-.status-open { color: #059669; display: inline-flex; align-items: center; gap: 6px; }
-.status-dot { width: 8px; height: 8px; background-color: #059669; border-radius: 50%; animation: pulse 2s infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); } 70% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); } 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); } }
+@media (max-width: 1024px) {
+  .project-card { grid-column: span 12; }
+  .display-xl { font-size: 3.5rem; }
+}
 
-/* Footer */
-footer { padding: 4rem 0; text-align: center; color: var(--text-secondary); font-size: 0.9rem; border-top: 1px solid rgba(255, 255, 255, 0.5); }
-.footer-actions { display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem; }
-.contact-btn { font-weight: 600; color: var(--text-primary); border-bottom: 1px solid transparent; }
-.contact-btn:hover { border-bottom-color: var(--text-primary); }
-
-/* Responsive */
 @media (max-width: 768px) {
-  .hero { padding-top: 5rem; }
-  .project-grid { grid-template-columns: 1fr; }
-  .nav-links { display: none; }
-  .stack-title { font-size: 2.25rem; }
-  .stack-grid { grid-template-columns: 1fr; }
-  .action-grid { grid-template-columns: 1fr; }
-}
+  .hero-section { padding: 6rem 0 4rem; }
+  .hero-headline { font-size: 2.5rem; }
+  .cta-row { flex-direction: column; align-items: flex-start; }
+  .footer-grid { flex-direction: column; gap: 2rem; }
+  .wp-item-link { grid-template-columns: 1fr; gap: 1rem; }
+  .nav-links { display: none; } /* Simplified for mobile view */
+}</style></head><body><a class="mf-skip-link" href="#main">Skip to content</a><main id="main">
 
-/* Skip Link */
-.skip-link { position: absolute; top: -10px; left: 0; background: #fff; color: #000; padding: 10px; z-index: 1000; transition: all 0.3s ease; }
-.skip-link:focus { top: 10px; }</style></head><body><a class="mf-skip-link" href="#main">Skip to content</a>
-<a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 bg-white/90 text-slate-800 rounded-md backdrop-blur shadow-sm">
-  Skip to main content
-</a>
 
-<main id="main">
+
+<div class="wp-container">
+  <div class="wp-grid-bg"></div>
+
   
-  <header class="page-header">
-    <div class="container header-inner">
-      <h1 class="page-title">Work &amp; Projects</h1>
-      <p class="page-subtitle">A showcase of intelligent systems, automated workflows, and scalable architectures.</p>
-      
-      
-      <nav class="filter-nav" aria-label="Project categories">
-        All Projects
-        AI &amp; Automation
-        Web Platforms
-      </nav>
+  <header class="wp-header">
+    <div class="wp-title-block">
+      <p class="mono-label">Selected Works / 2023-Present</p>
+      <h1>System Architecture<br />&amp; Autonomous Systems</h1>
+      <p>A collection of projects bridging abstract AI concepts with production-ready systems.</p>
     </div>
+    <nav class="wp-filters" aria-label="Filter projects">
+      All Systems
+      AI Agents
+      Web Platforms
+    </nav>
   </header>
 
   
-  <section class="project-grid container" id="projects-container">
-    
-    
-    <article class="glass-card project-card" data-category="AI/ML">
-      <div class="card-glass"></div>
-      <div class="card-content">
-        <div class="card-header">
-          <span class="category-tag">AI/ML</span>
-          <h2 class="project-title">Sellbird</h2>
-        </div>
-        <p class="project-summary">
-          An open-source outreach platform that runs on your existing Claude or ChatGPT subscription. Automates the full outbound pipeline: discovering companies, verifying emails, drafting personalized cold emails, and sending via Gmail/Microsoft 365.
-        </p>
-        <div class="tech-stack">
-          <span class="tech-pill">Python</span>
-          <span class="tech-pill">Claude Code CLI</span>
-          <span class="tech-pill">ChatGPT Codex</span>
-          <span class="tech-pill">OpenStreetMap</span>
-        </div>
-        <div class="card-actions">
-          <a target="_blank" rel="noopener noreferrer" class="action-link">
-            View Source <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          </a>
-        </div>
-      </div>
-    </article>
+  <section class="wp-list-section">
+    <ul class="wp-list">
+      
+      
+      <li class="wp-item" data-category="AI/ML">
+        <a href="#" class="wp-item-link">
+          <div class="wp-item-meta">
+            <div class="wp-item-title">Sellbird</div>
+            <div class="wp-item-desc">Open-source outreach platform running on existing Claude/ChatGPT subscriptions. Automates the full outbound pipeline from discovery to reply handling without separate model API costs.</div>
+            <div class="wp-tech-grid">
+              <span class="wp-tech-pill">Python</span>
+              <span class="wp-tech-pill">Claude Code CLI</span>
+              <span class="wp-tech-pill">Codex</span>
+              <span class="wp-tech-pill">OpenStreetMap</span>
+            </div>
+          </div>
+          <div class="wp-item-action">
+            <span class="wp-status">In Progress</span>
+            <span class="wp-arrow">↗</span>
+          </div>
+        </a>
+      </li>
 
-    
-    <article class="glass-card project-card" data-category="Other">
-      <div class="card-glass"></div>
-      <div class="card-content">
-        <div class="card-header">
-          <span class="category-tag">Platform</span>
-          <h2 class="project-title">Citable</h2>
-        </div>
-        <p class="project-summary">
-          A self-improving support chatbot that ingests company documentation to provide cited answers while automatically identifying knowledge gaps. It drafts suggested responses for unanswered questions and allows users to approve them.
-        </p>
-        <div class="tech-stack">
-          <span class="tech-pill">Next.js 14</span>
-          <span class="tech-pill">TypeScript</span>
-          <span class="tech-pill">PostgreSQL</span>
-          <span class="tech-pill">OpenRouter</span>
-          <span class="tech-pill">Tailwind CSS</span>
-        </div>
-        <div class="card-actions">
-          <a target="_blank" rel="noopener noreferrer" class="action-link">
-            View Source <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          </a>
-        </div>
-      </div>
-    </article>
+      
+      <li class="wp-item" data-category="Other">
+        <a href="#" class="wp-item-link">
+          <div class="wp-item-meta">
+            <div class="wp-item-title">Citable</div>
+            <div class="wp-item-desc">Self-improving support chatbot that ingests documentation to provide cited answers. Features a "Gap Brief" system to identify knowledge holes and draft suggested responses for human approval.</div>
+            <div class="wp-tech-grid">
+              <span class="wp-tech-pill">Next.js 14</span>
+              <span class="wp-tech-pill">TypeScript</span>
+              <span class="wp-tech-pill">PostgreSQL</span>
+              <span class="wp-tech-pill">Drizzle ORM</span>
+              <span class="wp-tech-pill">OpenRouter</span>
+            </div>
+          </div>
+          <div class="wp-item-action">
+            <span class="wp-status">In Progress</span>
+            <span class="wp-arrow">↗</span>
+          </div>
+        </a>
+      </li>
 
-    
-    <article class="glass-card project-card" data-category="Other">
-      <div class="card-glass"></div>
-      <div class="card-content">
-        <div class="card-header">
-          <span class="category-tag">SaaS</span>
-          <h2 class="project-title">MorphFolio</h2>
-        </div>
-        <p class="project-summary">
-          An AI-powered portfolio management platform that automates the creation of professional developer portfolios from GitHub repositories. Leverages conversational design to generate original, publishable websites.
-        </p>
-        <div class="tech-stack">
-          <span class="tech-pill">Next.js</span>
-          <span class="tech-pill">React 19</span>
-          <span class="tech-pill">Neon PostgreSQL</span>
-          <span class="tech-pill">Drizzle ORM</span>
-          <span class="tech-pill">Vercel AI SDK</span>
-        </div>
-        <div class="card-actions">
-          <a target="_blank" rel="noopener noreferrer" class="action-link">
-            View Source <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          </a>
-        </div>
-      </div>
-    </article>
+      
+      <li class="wp-item" data-category="Other">
+        <a href="#" class="wp-item-link">
+          <div class="wp-item-meta">
+            <div class="wp-item-title">MorphFolio</div>
+            <div class="wp-item-desc">AI-powered portfolio management platform. Transforms developer profiles into original, publishable static websites via conversational design and automated generation pipelines.</div>
+            <div class="wp-tech-grid">
+              <span class="wp-tech-pill">React 19</span>
+              <span class="wp-tech-pill">Vercel AI SDK</span>
+              <span class="wp-tech-pill">Neon PostgreSQL</span>
+              <span class="wp-tech-pill">GitHub App</span>
+            </div>
+          </div>
+          <div class="wp-item-action">
+            <span class="wp-status">In Progress</span>
+            <span class="wp-arrow">↗</span>
+          </div>
+        </a>
+      </li>
 
-    
-    <article class="glass-card project-card" data-category="Other">
-      <div class="card-glass"></div>
-      <div class="card-content">
-        <div class="card-header">
-          <span class="category-tag">DevTools</span>
-          <h2 class="project-title">PromptForge</h2>
-        </div>
-        <p class="project-summary">
-          A web-based planning and workflow platform designed to streamline AI-assisted software development. Transforms initial concepts into structured development plans and ready-to-use coding prompts for Cursor and Copilot.
-        </p>
-        <div class="tech-stack">
-          <span class="tech-pill">Node.js</span>
-          <span class="tech-pill">Supabase</span>
-          <span class="tech-pill">Vercel</span>
-          <span class="tech-pill">Playwright</span>
-        </div>
-        <div class="card-actions">
-          <a target="_blank" rel="noopener noreferrer" class="action-link">
-            View Source <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          </a>
-        </div>
-      </div>
-    </article>
+      
+      <li class="wp-item" data-category="Other">
+        <a href="#" class="wp-item-link">
+          <div class="wp-item-meta">
+            <div class="wp-item-title">PromptForge</div>
+            <div class="wp-item-desc">Planning and workflow control layer for AI-assisted development. Turns software ideas into structured architecture proposals and atomic coding prompts for Cursor and Copilot.</div>
+            <div class="wp-tech-grid">
+              <span class="wp-tech-pill">Node.js</span>
+              <span class="wp-tech-pill">Supabase</span>
+              <span class="wp-tech-pill">Playwright</span>
+              <span class="wp-tech-pill">Vercel</span>
+            </div>
+          </div>
+          <div class="wp-item-action">
+            <span class="wp-status">In Progress</span>
+            <span class="wp-arrow">↗</span>
+          </div>
+        </a>
+      </li>
 
+    </ul>
   </section>
-</main>
-
-
-
-</body></html>
+</div></main></body></html>
